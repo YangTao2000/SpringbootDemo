@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+    <bean id="cat" class="com.example.springbootdemo.simpleDemo.beanDemo.Cat"/>
+    <bean id="dog123" class="com.example.springbootdemo.simpleDemo.beanDemo.Dog"/>
+
+    <bean id="people" class="com.example.springbootdemo.simpleDemo.beanDemo.People" autowire="byName">
+        <property name="name" value="山姆你好呀"/>
+        <property name="dog" ref="dog123"/>
+        <property name="cat" ref="cat"/>
+    </bean>
+</beans>
